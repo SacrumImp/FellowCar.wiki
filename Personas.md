@@ -1,6 +1,6 @@
 ### Persona 1
 This is Margo. 
-
+![Photo Dusan Jovic from Unsplash. Free unsplash license](https://unsplash.com/photos/2V4Qhq55maY)
 She is 26 years old.
 
 She works as a product manager at Sber. Her work requires her to go to the office every day. She usually takes subway but sometimes she orders Yandex Go (not so often though as it is still a bit expensive for her).
@@ -10,7 +10,7 @@ On Sunday she prefers going to Luzhniki to the swimming pool. Those two places a
 
 ### Persona 2
 This is Sergey. 
-
+![Photo Joseph Frank from Unsplash. Free unsplash license](https://unsplash.com/photos/XGC_1eH_ZGI)
 He is 32 years old. 
 Sergey is a consultant at B1. At work he communicates a lot with people which he likes most about it. He is an owner of a car and has experience of driving for about 10 years. The ride to work for him usually takes 50 minutes during which he likes listening to radio but misses chatting with someone a bit.
 At the weekend he has box training at Luzhniki. In the evening he likes meeting with his friends (and friends of their friends), as Sergey is the only one who doesn't drink he is also the one who takes everybody else home.
