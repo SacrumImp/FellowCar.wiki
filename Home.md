@@ -5,17 +5,16 @@ Welcome to the FellowCar wiki!
 
 **FellowCar**
 
-# List of team members:
+# List of team members and roles:
 
-* Adelina Dzhalelova
-* Alejandro Lagunes
-* Alexander Gornostaev
-* Mariam Shashikyan
-* Vladislav Alpeev
+* Adelina Dzhalelova (backend developer)
+* Alejandro Lagunes (marketing, designer, requirements engineer)
+* Alexander Gornostaev (Android developer, project manager)
+* Mariam Shashikyan (requirements engineer, copyright)
+* Vladislav Alpeev (backend developer)
 
-# Product description:
-
-FellowCar is a service for car owners willing to save on their travel costs and for people interested in alternative means of transportation in urban areas. Passenger users use client applications to select their desired destination and their starting point. The service scans through available car owner users and their scheduled routes and selects the ones most suitable for them to meet their demands. On the other hand, car owners can follow their usual routes picking up passenger users without drastic altering of their schedule.
+# Product description and scope:
+FellowCar is a service for carpooling with ability of creating user-managed virtual social communities. The service allows different roles for registered users: a passenger, a car owner, a community administrator. Any user benefits from using the service. Passengers use client applications to schedule their carpooling rides with other users, registered car owners, to cut down transportation costs and use an alternative way of transportation. Car owners can pick up passengers suggested to them by the service whether they feel chatting with or meeting/helping someone. Community administrators can create closed communities with access per invitation to guarantee the safety of all other users who use the service as passengers or drivers. This way passengers and drivers can filter the users by their communities and don't have fear of meeting an unreliable person - which is the case for usual carpooling applications.
 
 ## Passenger users will be able to:
 
@@ -28,6 +27,12 @@ Preserve the environment by reusing the already existing resources.
 Compensate car maintenance costs.
 Reduce traffic on the roads.
 Help people out.
+Spend time chatting.
+
+## Community managers can create a carpooling community:
+For their company.
+A local hobby group.
+A neighborhood or a village.
 
 ## Delivery
 The service is shipped online and is provided to users via web and mobile client applications.
