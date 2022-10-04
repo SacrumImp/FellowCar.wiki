@@ -52,6 +52,9 @@ Blabla Car, HyreCar, Car2go, GetAround, ZipCar, GigCar, Share, Hyre Car, Enterpr
 * Black and favorite save lists. Users can save other user profiles to these lists based on their experience.
 * Calculate the ride net costs. As car owners, users can see the predicted ride price and reference it if they want to charge picked up passengers. 
 
+# Value proposition canvas:
+![IMG_0015](https://user-images.githubusercontent.com/29941692/193904845-292498c1-e86e-4aa3-ac38-7690052b4558.jpeg)
+
 # Sources
 
 [1] T. Overview and O. Romanovskaya, "Top 8 Carsharing Mobile Apps: Market Overview | Mobindustry", Mobindustry | Custom-crafted mobile and web solutions, 2022. [Online]. Available: https://www.mobindustry.net/blog/top-8-carsharing-mobile-apps/. [Accessed: 12- Sep- 2022].
