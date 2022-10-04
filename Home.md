@@ -53,7 +53,8 @@ Blabla Car, HyreCar, Car2go, GetAround, ZipCar, GigCar, Share, Hyre Car, Enterpr
 * Calculate the ride net costs. As car owners, users can see the predicted ride price and reference it if they want to charge picked up passengers. 
 
 # Value proposition canvas:
-![IMG_0015](https://user-images.githubusercontent.com/29941692/193904845-292498c1-e86e-4aa3-ac38-7690052b4558.jpeg)
+![IMG_0016](https://user-images.githubusercontent.com/29941692/193905217-b732c574-95ca-483c-b991-f784ede216b5.png)
+
 
 # Sources
 
