@@ -12,8 +12,10 @@ On Sunday she prefers going to Luzhniki to the swimming pool. Those two places a
 
 ### Persona 2
 This is Sergey. 
-![Photo Joseph Frank from Unsplash. Free unsplash license](https://unsplash.com/photos/XGC_1eH_ZGI)
 He is 32 years old. 
+
+<img height="350px" src="https://user-images.githubusercontent.com/29941692/197424486-88bc0934-9a09-47a9-914c-44172dcd29ae.jpg">
+
 Sergey is a consultant at B1. At work he communicates a lot with people which he likes most about it. He is an owner of a car and has experience of driving for about 10 years. The ride to work for him usually takes 50 minutes during which he likes listening to radio but misses chatting with someone a bit.
 At the weekend he has box training at Luzhniki. In the evening he likes meeting with his friends (and friends of their friends), as Sergey is the only one who doesn't drink he is also the one who takes everybody else home.
 
