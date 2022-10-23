@@ -3,7 +3,7 @@ This is Margo.
 
 She is 26 years old.
 
-<img style="height: 100px; width: 100px;" src="https://user-images.githubusercontent.com/29941692/197424285-68e38c36-ad24-4ef3-9001-aa0fd881ed93.jpg">
+<img height="150px" src="https://user-images.githubusercontent.com/29941692/197424285-68e38c36-ad24-4ef3-9001-aa0fd881ed93.jpg">
 
 She works as a product manager at Sber. Her work requires her to go to the office every day. She usually takes subway but sometimes she orders Yandex Go (not so often though as it is still a bit expensive for her).
 On Saturday she takes French classes in the school Simple Francais which is located on the subway station Chistye Prudy.
