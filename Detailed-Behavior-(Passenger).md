@@ -1,0 +1,3 @@
+Passenger start using our app and firs of all  he/she should log in. After that all functions are available but we will focus on process of finding a rote. For that reasoun screen with a list of routes can be used. It is a state "Looking for a suitable route". Then passenger will sen/d a request to the coosen driver and await for his/her response. After recieving an approval everything is ready for the trip. After it passenger can do several actions and than return to his/her every daty life. Unfortunately we have one bad scenario when passenger try but can't find suitable route. It some cases he/she can end attempts and leave our app.
+
+![detailed behavior](https://user-images.githubusercontent.com/29941692/197428621-7b2b0d15-31b9-4a14-9491-3dd73ae7bbdd.png)
