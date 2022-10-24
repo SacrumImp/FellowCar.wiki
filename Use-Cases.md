@@ -1,4 +1,4 @@
-# Use Cases 
+
 ### Community Manager
 
 1. Manage a community
