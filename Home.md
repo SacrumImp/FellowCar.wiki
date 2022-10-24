@@ -7,11 +7,10 @@ Welcome to the FellowCar wiki!
 
 # List of team members and roles:
 
-* Adelina Dzhalelova (backend developer)
-* Alejandro Lagunes (marketing, designer, requirements engineer)
-* Alexander Gornostaev (Android developer, project manager)
-* Mariam Shashikyan (requirements engineer, copyright)
-* Vladislav Alpeev (backend developer)
+* Alejandro Lagunes (Business Analyst, Req. Eng, Data Modeller, UX/UI Designer)
+* Alexander Gornostaev (Frontent Dev, Req. Eng. (use-cases), Team manager)
+* Mariam Shashikyan (Frontend (part), Req. Eng. (use-case part., story map part.), copyright)
+* Vladislav Alpeev (Backend developer, Req. Eng. (Value proposition canvas), Data modeling, Detailed behavior)
 
 # Product description and scope:
 FellowCar is a service for carpooling with ability of creating user-managed virtual social communities. The service allows different roles for registered users: a passenger, a car owner, a community administrator. Any user benefits from using the service. Passengers use client applications to schedule their carpooling rides with other users, registered car owners, to cut down transportation costs and use an alternative way of transportation. Car owners can pick up passengers suggested to them by the service whether they feel chatting with or meeting/helping someone. Community administrators can create closed communities with access per invitation to guarantee the safety of all other users who use the service as passengers or drivers. This way passengers and drivers can filter the users by their communities and don't have fear of meeting an unreliable person - which is the case for usual carpooling applications.
