@@ -78,6 +78,8 @@ Reusing pipes and filters is better because of their better organisation. Howeve
 ## 2. Vladislav
 
 ## 3. Mary
- ### Solution of KWIC: https://drive.google.com/drive/folders/1Lp-Im4oT5pYkLY7eXWXqTv9yq3M9g2Q6
- ### Solution of 8Queens: https://drive.google.com/drive/folders/17Pfp1-0Qr6C1Fps_nDYF3ng3HXl-vSZx
+ ### Solution of KWIC: 
+https://drive.google.com/drive/folders/1Lp-Im4oT5pYkLY7eXWXqTv9yq3M9g2Q6
+ ### Solution of 8Queens: 
+https://drive.google.com/drive/folders/17Pfp1-0Qr6C1Fps_nDYF3ng3HXl-vSZx
 ## 4. Alexander
