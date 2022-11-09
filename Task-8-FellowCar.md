@@ -1,5 +1,3 @@
-# Task 8
-
 ### Problem A. Key Word in Context (KWIC)
 For problem description see https://en.wikipedia.org/wiki/Key_Word_in_Context 
 
