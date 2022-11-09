@@ -55,23 +55,23 @@ Alejandro Lagunes | Abstract Data Types | - | + | + | + | +
 Sefa Şenlik | Event-driven | + | - | + | - | +
 
 
-Change each module
+### Change each module
 
 Changing each module is easier in the event-driven method, as the number of classes is smaller, as is the dependency of each function. However, it is considered that in a similar project the difference is not so significant.
 
-Change data representation.
+### Change data representation.
 
 Changing the representation of the data is considered a difficult process in both situations. However, considering that the structuring of events is not as polished, changing the data becomes tedious due to the order in which the project is placed.
 
-Additional functionality
+### Additional functionality
 
 Adding functionality is at the same level of complexity. However, due to its organisation, I would personally use Pipes and Filters.
 
-Performance
+### Performance
 
 Performance is much better in Pipes and Filters, probably also because of the relationship to the programming language.
 
-Reuse
+### Reuse
 
 Reusing pipes and filters is better because of their better organisation. However, both have a lack of external dependency. At this point it is considered a draw and it was discussed that it depends on time, preferences and programmer.
 
