@@ -35,8 +35,8 @@ Alejandro Lagunes | Abstract Data Types | - | + | + | + | +
 Sefa Şenlik | Event-driven | + | - | + | - | -
 
 
-2. Vladislav
+## 2. Vladislav
 
-3. Mary
+## 3. Mary
 
-4. Alexander
+## 4. Alexander
