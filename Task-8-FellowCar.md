@@ -9,7 +9,7 @@ For problem description see https://en.wikipedia.org/wiki/Eight_queens_puzzle
 ### 1.1. Solution of KWIC:
 
 * Alejandro's repo with code and how to run: https://github.com/Alekla0126/KWIC
-* Anastasia's repository: 
+* Anastasia's repository: https://disk.yandex.ru/d/IkLIT_Q9z8JE8w
 
 ### 1.2. Comparison of KWIC:
 
