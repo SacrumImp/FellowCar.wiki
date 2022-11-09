@@ -36,6 +36,10 @@ Likewise, changing the representation of data is easier in Abstract Data Types, 
 
 Performance is much better in Pipes and Filters, probably also because of the relationship to the programming language.
 
+Anastasia's:
+
+![Abstract Data Types in seconds](https://drive.google.com/file/d/1lTEPks2o5_RGvWWMvdVedpUsAUfew_Eh/view?usp=sharing)
+
 ### Reuse
 
 It is clear that reusing Pipes and Filters is easier, as it only needs to know the input and output data and will behave in a robust and well-structured way.
