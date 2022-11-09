@@ -8,7 +8,8 @@ For problem description see https://en.wikipedia.org/wiki/Eight_queens_puzzle
 
 ### 1.1. Solution of KWIC:
 
-Repo with code and how to run: https://github.com/Alekla0126/KWIC
+* Alejandro's repo with code and how to run: https://github.com/Alekla0126/KWIC
+* Anastasia's repository: 
 
 ### 1.2. Comparison:
 
@@ -16,8 +17,8 @@ Repo with code and how to run: https://github.com/Alekla0126/KWIC
 
 Author of the solution | Method used | Change each module | Change data representation | Additional functionality | Performance | Reuse
 -- | -- | -- | -- | -- | -- | --
-Alejandro Lagunes | Abstract Data Types | + | - | + | + | -
-Sefa Şenlik | Shared Data | - | + | - | - | +
+Alejandro Lagunes | Pipes and filters | + | - | + | + | -
+Anastasia Alekseeva | Abstract Data Types | - | + | - | - | +
 
 
 
