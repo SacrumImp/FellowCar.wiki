@@ -17,8 +17,8 @@ For problem description see https://en.wikipedia.org/wiki/Eight_queens_puzzle
 
 Author of the solution | Method used | Change each module | Change data representation | Additional functionality | Performance | Reuse
 -- | -- | -- | -- | -- | -- | --
-Alejandro Lagunes | Pipes and filters | + | - | + | + | -
-Anastasia Alekseeva | Abstract Data Types | - | + | - | - | +
+Alejandro Lagunes | Pipes and filters | - | - | + | + | +
+Anastasia Alekseeva | Abstract Data Types | + | + | - | - | -
 
 
 
