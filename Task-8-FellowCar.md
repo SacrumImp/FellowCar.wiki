@@ -42,8 +42,8 @@ Abstract Data types in seconds:
 
 Pipes and Filters in milliseconds:
 
- 
-<img width="347" alt="Queens_alejandro_milli" src="https://user-images.githubusercontent.com/60949261/200940248-469cd587-939a-44d4-946b-8bd99ea80c3e.png">
+<img width="126" alt="Time_milliseconds_KWIC" src="https://user-images.githubusercontent.com/60949261/200941453-eb0e42b2-41b9-4b8b-b4d3-5376493346be.png">
+
 
 
 ### Reuse
@@ -75,15 +75,25 @@ Changing the representation of the data is considered a difficult process in bot
 
 ### Additional functionality
 
-Adding functionality is at the same level of complexity. However, due to its organisation, I would personally use Pipes and Filters.
+Adding functionality is at the same level of complexity. However, due to its organisation, I would personally use Abstract Data Types.
 
 ### Performance
 
-Performance is much better in Pipes and Filters, probably also because of the relationship to the programming language.
+Performance is much better in Abstract Data Types, probably also because of the relationship to the programming language.
+
+Event-driven in seconds:
+
+<img width="272" alt="Queens in seconds sefa" src="https://user-images.githubusercontent.com/60949261/200940988-e35151a9-45ac-41c8-8c14-fc0728bd7919.png">
+
+
+Abstract Data Types in milliseconds:
+
+<img width="347" alt="Queens_alejandro_milli" src="https://user-images.githubusercontent.com/60949261/200940939-79beb407-03b0-432a-9817-8b82321d5864.png">
+
 
 ### Reuse
 
-Reusing pipes and filters is better because of their better organisation. However, both have a lack of external dependency. At this point it is considered a draw and it was discussed that it depends on time, preferences and programmer.
+Reusing Abstract Data Types is better because of their better organisation. However, Event-driven have a lack of external dependency. At this point it is considered a draw and it was discussed that it depends on time, preferences and programmer.
 
 ## 2. Vladislav
 
