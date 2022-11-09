@@ -20,12 +20,12 @@ Author of the solution | Method used | Change each module | Change data represen
 Alejandro Lagunes | Pipes and filters | - | - | + | + | +
 Anastasia Alekseeva | Abstract Data Types | + | + | - | - | -
 
-### 1.3. Solution of N-queen:
+### 1.3. Solution of N-queens:
 
 * Alejandro's repo with code and how to run: https://github.com/Alekla0126/KWIC
-* Anastasia's repository: 
+* Sefa's repository: 
 
-### 1.4. Comparison of N-queen:
+### 1.4. Comparison of N-queens:
 
 <!DOCTYPE html>
 
