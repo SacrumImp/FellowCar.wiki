@@ -12,6 +12,13 @@ https://github.com/Alekla0126/KWIC
 
 ### 1.2. Comparison:
 
+<!DOCTYPE html>
+
+Solver | Method | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse
+-- | -- | -- | -- | -- | -- | --
+Sefa Şenlik | Abstract Data Types | + | - | + | + | -
+Aleksandra Blinova | Shared Data | - | + | - | - | +
+
 
 
 
