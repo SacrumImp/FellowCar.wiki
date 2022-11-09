@@ -31,7 +31,7 @@ Anastasia Alekseeva | Abstract Data Types | + | + | - | - | -
 
 Author of the solution | Method used | Change each module | Change data representation | Additional functionality | Performance | Reuse
 -- | -- | -- | -- | -- | -- | --
-Alejandro Lagunes | Pipes-and-filters | - | + | + | + | +
+Alejandro Lagunes | Abstract Data Types | - | + | + | + | +
 Sefa Şenlik | Event-driven | + | - | + | - | -
 
 
