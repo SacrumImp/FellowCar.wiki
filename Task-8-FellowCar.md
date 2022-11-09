@@ -22,7 +22,7 @@ Anastasia Alekseeva | Abstract Data Types | + | + | - | - | -
 
 ### 1.3. Solution of N-queens:
 
-* Alejandro's repo with code and how to run: https://github.com/Alekla0126/KWIC
+* Alejandro's repo with code and how to run: https://github.com/Alekla0126/N_queen
 * Sefa's repository: 
 
 ### 1.4. Comparison of N-queens:
