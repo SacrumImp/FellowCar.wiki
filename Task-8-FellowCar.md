@@ -10,6 +10,8 @@ For problem description see https://en.wikipedia.org/wiki/Eight_queens_puzzle
 
 https://github.com/Alekla0126/KWIC
 
-### 1.2. The comparison can be found in:
+### 1.2. Comparison:
+
+
 
 
