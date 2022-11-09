@@ -36,9 +36,15 @@ Likewise, changing the representation of data is easier in Abstract Data Types, 
 
 Performance is much better in Pipes and Filters, probably also because of the relationship to the programming language.
 
-Anastasia's:
+Abstract Data types in seconds:
 
-![Abstract Data Types in seconds](https://drive.google.com/file/d/1lTEPks2o5_RGvWWMvdVedpUsAUfew_Eh/view?usp=sharing)
+<img width="347" alt="Queens_nastya_exctime" src="https://user-images.githubusercontent.com/60949261/200940097-53b3a6e3-b3d9-481e-90f9-809d0015a65a.png">
+
+Pipes and Filters in milliseconds:
+
+ 
+<img width="347" alt="Queens_alejandro_milli" src="https://user-images.githubusercontent.com/60949261/200940248-469cd587-939a-44d4-946b-8bd99ea80c3e.png">
+
 
 ### Reuse
 
