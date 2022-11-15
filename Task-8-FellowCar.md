@@ -30,7 +30,7 @@ Likewise, changing the representation of data is easier in Abstract Data Types, 
 
 ### Additional functionality
 
-Likewise, changing the representation of data is easier in Abstract Data Types, due to their simplicity and low degree of dependency compared to Filters and Pipes. In the case of Pipes and Filters, they are more robust, but a small change in inputs and outputs generates a complete change of the program.
+Similarly, changing the representation of data is easier in Abstract Data Types, due to their simplicity and low degree of dependency compared to Filters and Pipes. In the case of Pipes and Filters, they are more robust, but a small change in inputs and outputs generates a complete change of the program.
 
 ### Performance
 
