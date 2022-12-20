@@ -5,6 +5,10 @@ Welcome to the FellowCar wiki!
 
 **FellowCar**
 
+# Expected technology stack:
+
+<img width="1152" alt="image" src="https://user-images.githubusercontent.com/29941692/208711727-943bcf1d-2a4c-4550-9953-fbb8eee8a6a4.png">
+
 # List of team members and roles:
 
 * Alejandro Lagunes (Business Analyst, Req. Eng, Data Modeller, UX/UI Designer)
